@@ -1,0 +1,145 @@
+/* General */
+* {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  flex-direction: column;
+  background-image: url("img/fondo.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Tablero de juego */
+.game-board {
+  width: 90vw; /* Ajuste responsive */
+  max-width: 300px; /* Límite de tamaño */
+  height: 90vw;
+  max-height: 300px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 0;
+  padding: 10px;
+}
+
+/* Estilos de las celdas */
+.cell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #6342ce;
+  cursor: pointer;
+  border: 2px solid #333;
+  box-shadow: 0 0 5px #c9c9c9, 0 0 5px #c9c9c9;
+  position: relative;
+  overflow: hidden; /* Evitar que las imágenes desborden */
+}
+
+.cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Hover para celdas */
+.cell:hover {
+  background-color: #b382e3;
+}
+
+/* Estado del juego */
+.status {
+  margin-bottom: 20px;
+  font-size: 24px;
+  background-color: #6342ce;
+  border-radius: 30px;
+  padding: 10px;
+  width: 220px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Imagen de título */
+img {
+  height: auto;
+  max-width: 600px;
+  align-items: center;
+}
+
+/* Contenedor de juego */
+.fondoJuego {
+  background-color: #fff;
+  border-radius: 50px;
+  width: 90vw;
+  max-width: 1080px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  gap: 10px;
+}
+div h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  background-color: #6342ce;
+  border-radius: 30px;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Información de jugador */
+.centro {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.player-info {
+  background-color: #6342ce;
+  color: #fff;
+  padding: 20px;
+  border-radius: 30px;
+  width: 180px;
+  text-align: center;
+}
+
+.player-info p {
+  font-size: 22px;
+  margin: 10px 0;
+  margin-bottom: 30px;
+}
+
+/* Botones */
+.chat-btn,
+.surrender-btn1,
+.surrender-btn2 {
+  margin-top: 10px;
+  background-color: #351f7e;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 80%;
+  box-shadow: 6px 4px 5px 0.06px #333;
+  border: 1px solid #cacaca;
+}
+
+.chat-btn:hover,
+.surrender-btn1:hover,
+.surrender-btn2:hover {
+  background-color: #b382e3;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de las Tres en raya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1><img src="img/titulo.png" alt="Título"></h1>
+    <div class="fondoJuego">
+        <div class="centro">
+            <h2>JUGADOR 1</h2>
+            <div class="player-info" id="player1">
+                <p>Ficha:<br> 
+                    <img style="width: 100px; height: 100px;" src="img/O.png" alt="O" class="symbol" id="player1-symbol">
+                </p>
+                <p>Partidas ganadas:<br> 
+                    <span style="font-size: 62px;" id="player1-score">2</span>
+                </p>
+                <button class="chat-btn">CHAT...</button>
+            </div>
+        </div>
+        
+        <div class="centro">
+            <div class="status" id="status"></div>
+            <div class="game-board" id="board"></div><br>
+            <button id="reset" class="surrender-btn1">RENDIRSE</button>
+        </div>
+
+        <div class="centro">
+            <h2>JUGADOR 2</h2>
+            <div class="player-info" id="player2">
+                <p>Ficha:<br> 
+                    <img style="width: 100px; height: 100px;" src="img/X.png" alt="X" class="symbol" id="player2-symbol">
+                </p>
+                <p>Partidas ganadas:<br>
+                    <span style="font-size: 62px;" id="player2-score">4</span>
+                </p>
+                <button class="chat-btn">CHAT...</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
